@@ -3,8 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      # Only run on main-pagesdeploy branch to avoid conflicts with dev work
-      - main-pagesdeploy
+      # Only run on main-ghdeploy branch to avoid conflicts with dev work
+      - main-ghdeploy
   workflow_dispatch:
 
 permissions:
